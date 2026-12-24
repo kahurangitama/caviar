@@ -1,6 +1,7 @@
-CAVIAR 1 81b887ae
+CAVIAR 1 19cc805f
 com.sc6531e.demo3d	1.0.0	0.4.0	26601	1	3D Demo	Показує можливості 3D-рушія.
 com.sc6531e.books	1.0.0	0.4.0	13403	0	Books	Читає текстові книжки з картки.
+com.sc6531e.browser	1.0.0	0.7.0	18698	0	Browser	Переглядайте локальні HTML-сторінки з папки /www на SD-картці.
 com.sc6531e.calculator	1.0.0	0.4.0	14887	0	Calculator	Калькулятор.
 com.sc6531e.calendar	1.0.0	0.4.0	13022	0	Calendar	Календар на місяць.
 com.sc6531e.camera	1.0.0	0.4.0	38106	b	Camera	Знімає фото й відео.

@@ -1,6 +1,7 @@
-CAVIAR 1 81b887ae
+CAVIAR 1 19cc805f
 com.sc6531e.demo3d	1.0.0	0.4.0	26601	1	3D Demo	Shows what the 3D engine can do.
 com.sc6531e.books	1.0.0	0.4.0	13403	0	Books	Reads text books from the card.
+com.sc6531e.browser	1.0.0	0.7.0	18698	0	Browser	Browse local HTML pages in /www on the SD card.
 com.sc6531e.calculator	1.0.0	0.4.0	14887	0	Calculator	Calculator.
 com.sc6531e.calendar	1.0.0	0.4.0	13022	0	Calendar	Month calendar.
 com.sc6531e.camera	1.0.0	0.4.0	38106	b	Camera	Takes photos and films.
