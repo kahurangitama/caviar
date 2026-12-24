@@ -1,0 +1,18 @@
+CAVIAR 1 81b887ae
+com.sc6531e.demo3d	1.0.0	0.4.0	26601	1	3D Demo	Shows what the 3D engine can do.
+com.sc6531e.books	1.0.0	0.4.0	13403	0	Books	Reads text books from the card.
+com.sc6531e.calculator	1.0.0	0.4.0	14887	0	Calculator	Calculator.
+com.sc6531e.calendar	1.0.0	0.4.0	13022	0	Calendar	Month calendar.
+com.sc6531e.camera	1.0.0	0.4.0	38106	b	Camera	Takes photos and films.
+com.sc6531e.clock	1.0.0	0.4.0	14628	0	Clock	Stopwatch, timer and world clock.
+com.sc6531e.files	1.0.0	0.4.0	19999	4	Files	Files on the card: open, send, delete.
+com.sc6531e.gallery	1.0.0	0.4.0	45654	0	Gallery	Shows the pictures on the card.
+com.sc6531e.gb	1.0.0	0.4.0	56523	1	Game Boy	Plays Game Boy games from the card.
+com.sc6531e.keys	1.0.0	0.4.0	10153	0	Keys	Shows which key is pressed.
+com.sc6531e.music	1.0.0	0.4.0	116440	0	Music	Plays music from the card.
+com.sc6531e.nes	1.0.0	0.4.0	32958	0	NES	Plays NES games from the card.
+com.sc6531e.racer	1.0.0	0.4.0	38897	1	Racer	A 3D racing game.
+com.sc6531e.video	1.0.0	0.4.0	41126	0	Video	Plays films from the card.
+com.sc6531e.recorder	1.0.0	0.4.0	146044	c	Диктофон	Records sound with the microphone.
+com.sc6531e.radio	1.0.0	0.4.0	46931	0	Радіо	FM radio.
+end
