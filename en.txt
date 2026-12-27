@@ -1,4 +1,4 @@
-CAVIAR 1 19cc805f
+CAVIAR 1 fc00e158
 com.sc6531e.demo3d	1.0.0	0.4.0	26601	1	3D Demo	Shows what the 3D engine can do.
 com.sc6531e.books	1.0.0	0.4.0	13403	0	Books	Reads text books from the card.
 com.sc6531e.browser	1.0.0	0.7.0	18698	0	Browser	Browse local HTML pages in /www on the SD card.
@@ -13,6 +13,7 @@ com.sc6531e.keys	1.0.0	0.4.0	10153	0	Keys	Shows which key is pressed.
 com.sc6531e.music	1.0.0	0.4.0	116440	0	Music	Plays music from the card.
 com.sc6531e.nes	1.0.0	0.4.0	32958	0	NES	Plays NES games from the card.
 com.sc6531e.racer	1.0.0	0.4.0	38897	1	Racer	A 3D racing game.
+com.sc6531e.kingdoms	1.1.0	0.9.2	143834	0	Tiny Kingdoms	A turn-based strategy game: cities, research, trade and war.
 com.sc6531e.video	1.0.0	0.4.0	41126	0	Video	Plays films from the card.
 com.sc6531e.recorder	1.0.0	0.4.0	146044	c	Диктофон	Records sound with the microphone.
 com.sc6531e.radio	1.0.0	0.4.0	46931	0	Радіо	FM radio.
