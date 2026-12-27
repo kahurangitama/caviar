@@ -1,4 +1,4 @@
-CAVIAR 2 e821c0e3
+CAVIAR 2 eadeadec
 com.sc6531e.demo3d	1.0.1	0.9.3	26611	1	0	0	en	240x320	2	LOSOS	3D Demo	Показує можливості 3D-рушія.
 com.sc6531e.books	1.0.1	0.9.3	13413	0	0	3	en	240x320	1	LOSOS	Books	Читає текстові книжки з картки.
 com.sc6531e.browser	3.0.0	0.9.5	70616	10	0	5	en,uk	240x320	3	LOSOS	Browser	Сторінки з картинками, обране й пошук через мобільний інтернет; HTML-файли з картки.
@@ -12,6 +12,7 @@ com.sc6531e.gallery	1.0.1	0.9.3	45664	0	0	2	en	240x320	3	LOSOS	Gallery	Пока�
 com.sc6531e.gb	1.0.1	0.9.3	56533	1	0	1	en	240x320	0	LOSOS	Game Boy	Запускає ігри Game Boy з картки.
 com.sc6531e.keys	1.0.1	0.9.3	10163	0	0	4	en	240x320	0	LOSOS	Keys	Показує, яку клавішу натиснуто.
 com.sc6531e.wallpapers	1.0.0	0.9.3	25189	0	3	0		240x320	4	LOSOS	Live wallpapers	П'ять обчислюваних шпалер: сяйво, океан, плазма, сфери й кристал. Нерухомі або рухомі, у дев'яти кольорах.
+com.sc6531e.mail	1.0.0	0.9.7	65091	10	0	5	en,uk	240x320	3	LOSOS	Mail	Електронна пошта через IMAP і SMTP: читання, відповіді, нові листи, папки. Для Gmail, ukr.net, Yahoo, Fastmail, Zoho та інших, з паролем для програм.
 com.sc6531e.music	1.0.1	0.9.3	116450	0	0	2	en	240x320	3	LOSOS	Music	Грає музику з картки.
 com.sc6531e.nes	1.0.1	0.9.3	32963	0	0	1	en	240x320	0	LOSOS	NES	Запускає ігри NES з картки.
 com.sc6531e.racer	1.0.1	0.9.3	38907	1	0	1	en	240x320	1	LOSOS	Racer	Гра: перегони в 3D.
