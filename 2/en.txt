@@ -1,0 +1,24 @@
+CAVIAR 2 e821c0e3
+com.sc6531e.demo3d	1.0.1	0.9.3	26611	1	0	0	en	240x320	2	LOSOS	3D Demo	Shows what the 3D engine can do.
+com.sc6531e.books	1.0.1	0.9.3	13413	0	0	3	en	240x320	1	LOSOS	Books	Reads text books from the card.
+com.sc6531e.browser	2.0.1	0.9.3	28340	10	0	5	en	240x320	1	LOSOS	Browser	Read web pages over the mobile internet, and HTML files in /www on the SD card.
+com.sc6531e.calculator	1.0.1	0.9.3	14897	0	0	3	en	240x320	1	LOSOS	Calculator	Calculator.
+com.sc6531e.calendar	1.0.1	0.9.3	13032	0	0	3	en	240x320	1	LOSOS	Calendar	Month calendar.
+com.sc6531e.camera	1.0.1	0.9.3	38116	b	0	2	en	240x320	0	LOSOS	Camera	Takes photos and films.
+com.sc6531e.clock	1.0.1	0.9.3	14638	0	0	3	en	240x320	1	LOSOS	Clock	Stopwatch, timer and world clock.
+com.sc6531e.input-en	1.0.0	0.9.3	777906	0	2	0	en		0	LOSOS	English T9	A dictionary for English text entry. Words: FrequencyWords (CC BY-SA 4.0), LibreOffice.
+com.sc6531e.files	1.1.1	0.9.3	21259	4	0	4	en	240x320	2	LOSOS	Files	Files on the card: open, send, delete.
+com.sc6531e.gallery	1.0.1	0.9.3	45664	0	0	2	en	240x320	3	LOSOS	Gallery	Shows the pictures on the card.
+com.sc6531e.gb	1.0.1	0.9.3	56533	1	0	1	en	240x320	0	LOSOS	Game Boy	Plays Game Boy games from the card.
+com.sc6531e.keys	1.0.1	0.9.3	10163	0	0	4	en	240x320	0	LOSOS	Keys	Shows which key is pressed.
+com.sc6531e.wallpapers	1.0.0	0.9.3	25189	0	3	0		240x320	4	LOSOS	Live wallpapers	Five computed wallpapers: Aurora, Ocean, Plasma, Orbs and Crystal. Still or moving, in nine colour schemes.
+com.sc6531e.music	1.0.1	0.9.3	116450	0	0	2	en	240x320	3	LOSOS	Music	Plays music from the card.
+com.sc6531e.nes	1.0.1	0.9.3	32963	0	0	1	en	240x320	0	LOSOS	NES	Plays NES games from the card.
+com.sc6531e.racer	1.0.1	0.9.3	38907	1	0	1	en	240x320	1	LOSOS	Racer	A 3D racing game.
+com.sc6531e.kingdoms	1.2.1	0.9.3	152901	0	0	1	en,uk	240x320	3	LOSOS	Tiny Kingdoms	A turn-based strategy game: cities, research, trade and war.
+com.sc6531e.video	1.0.1	0.9.3	41136	0	0	2	en	240x320	0	LOSOS	Video	Plays films from the card.
+com.sc6531e.recorder	1.0.1	0.9.3	146054	c	0	2	uk	240x320	1	LOSOS	Диктофон	Records sound with the microphone.
+com.sc6531e.radio	1.0.1	0.9.3	46937	0	0	2	uk	240x320	0	LOSOS	Радіо	FM radio.
+com.sc6531e.lang-uk	1.0.0	0.9.3	37465	0	1	0	uk		3	LOSOS	Українська	The interface of the phone in Ukrainian.
+com.sc6531e.input-uk	1.0.0	0.9.3	2064323	0	2	0	uk		0	LOSOS	Українська T9	Ukrainian text entry with a dictionary. Words: FrequencyWords (CC BY-SA 4.0), LibreOffice (MPL 1.1).
+end
