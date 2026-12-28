@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Caviar, the app store of LOSOS'</title>
+<meta name="description" content="Apps, games and extensions for LOSOS', an operating system for phones with real buttons. Small signed files, installed on the phone or copied to its memory card.">
+<meta property="og:title" content="Caviar, the app store of LOSOS'">
+<meta property="og:description" content="Small signed apps for phones with real buttons.">
+<meta property="og:image" content="https://kahurangitama.github.io/caviar/web/banner.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="web/favicon.png">
+<link rel="stylesheet" href="web/style.css">
+</head>
+<body>
+<header class="band top">
+  <a class="brand" href="#top"><img src="web/favicon.png" alt="" width="45" height="25">Caviar</a>
+  <nav>
+    <a href="#apps" data-t="navApps">Apps</a>
+    <a href="#install" data-t="navInstall">Install</a>
+    <a href="#make" data-t="navMake">Make an app</a>
+    <a href="https://github.com/kahurangitama/caviar">GitHub</a>
+    <button id="lang" type="button" lang="uk">Українською</button>
+  </nav>
+</header>
+
+<main id="top">
+<section class="band hero">
+  <div class="say">
+    <h1 data-t="h1">Apps for phones with real buttons</h1>
+    <p data-t="lead">Caviar is the app store of LOSOS'. Every app is one small signed file. Install it on the phone, or copy it to the memory card.</p>
+    <p class="go"><a class="btn" href="#apps" data-t="browse">Browse the apps</a> <a class="btn line" href="https://kahurangitama.github.io/losos/" data-t="what">What is LOSOS'?</a></p>
+  </div>
+  <div class="tin" id="tin">
+    <svg viewBox="0 0 600 600" aria-hidden="true">
+      <defs>
+        <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e9fbff"/><stop offset=".45" stop-color="#5f8ea3"/><stop offset="1" stop-color="#1c3f52"/></linearGradient>
+        <linearGradient id="paint" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3be3ff"/><stop offset="1" stop-color="#00a9d6"/></linearGradient>
+        <radialGradient id="egg" cx=".36" cy=".32" r=".75"><stop offset="0" stop-color="#ff8a4a"/><stop offset=".45" stop-color="#f03a22"/><stop offset="1" stop-color="#8d1210"/></radialGradient>
+        <radialGradient id="deep" cx=".5" cy=".5" r=".5"><stop offset=".8" stop-color="#200405" stop-opacity="0"/><stop offset="1" stop-color="#200405" stop-opacity=".75"/></radialGradient>
+        <clipPath id="hole"><circle cx="300" cy="300" r="238"/></clipPath>
+        <g id="roe"><circle r="12.5" fill="url(#egg)"/><circle cx="-4" cy="-4.5" r="2.4" fill="#ffd9c4"/></g>
+        <path id="over" d="M36.5 300a263.5 263.5 0 0 1 527 0"/>
+        <path id="under" d="M22 300a278 278 0 0 0 556 0"/>
+      </defs>
+      <circle cx="318" cy="322" r="276" fill="#040d13"/>
+      <circle cx="300" cy="300" r="296" fill="url(#metal)"/>
+      <circle cx="300" cy="300" r="290" fill="url(#paint)"/>
+      <circle cx="300" cy="300" r="249" fill="url(#metal)"/>
+      <circle cx="300" cy="300" r="241" fill="#3a0808"/>
+      <g id="eggs" clip-path="url(#hole)"></g>
+      <circle cx="300" cy="300" r="241" fill="url(#deep)"/>
+      <g class="rim"><text><textPath href="#over" startOffset="50%" text-anchor="middle">LOSOS' CAVIAR</textPath></text>
+      <text class="small"><textPath href="#under" startOffset="50%" text-anchor="middle" id="net">Net weight</textPath></text></g>
+    </svg>
+    <div id="balls"></div>
+  </div>
+</section>
+
+<section class="band star" id="star" hidden>
+  <div class="say">
+    <img id="starIcon" class="icon" alt="" width="72" height="72">
+    <h2>Emberdeep</h2>
+    <p data-t="ember">A 3D dungeon crawler for a 208 MHz phone. Stone with relief, light worked out for every pixel, real shadows and live fire, in a file smaller than one smartphone photo.</p>
+    <p class="go"><button class="btn" type="button" id="starOpen" data-t="look">See Emberdeep</button></p>
+  </div>
+  <div class="trio" id="trio"></div>
+</section>
+
+<section class="band" id="apps">
+  <div class="head">
+    <h2 data-t="all">Everything in the tin</h2>
+    <p id="count"></p>
+  </div>
+  <div class="tools">
+    <div class="tabs" id="tabs"></div>
+    <input id="find" type="search" placeholder="Search" aria-label="Search">
+  </div>
+  <ul class="list" id="list"><li class="note" data-t="wait">Loading the list…</li></ul>
+  <noscript><p>The list needs JavaScript. All packages are also in the <a href="https://github.com/kahurangitama/caviar/tree/main/2/apps">folder on GitHub</a>.</p></noscript>
+</section>
+
+<section class="band red" id="install">
+  <h2 data-t="get">Two ways onto the phone</h2>
+  <div class="two">
+    <div>
+      <h3 data-t="air">Over the air</h3>
+      <ol>
+        <li data-t="air1">Open Caviar in the menu of the phone. It loads the list over mobile internet.</li>
+        <li data-t="air2">Pick an app and choose Install. Keep the page open until it is done.</li>
+        <li data-t="air3">The phone checks the signature, and the app appears in the menu.</li>
+      </ol>
+      <p data-t="airNote">The date on the phone must be right, or the secure connection fails. A download that breaks off continues next time.</p>
+    </div>
+    <div>
+      <h3 data-t="card">With the memory card</h3>
+      <ol>
+        <li data-t="card1">Open an app on this page and download its .cvr file.</li>
+        <li data-t="card2">Copy it to the folder “apps” on the card.</li>
+        <li data-t="card3">Put the card into the phone. The app is in the menu.</li>
+      </ol>
+      <p data-t="cardNote">Languages, T9 and wallpapers go to the folder “ext”. The phone does not check the signature of files you copy yourself, so take them only from here.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="make">
+  <h2 data-t="make">Make your own app</h2>
+  <div class="two">
+    <p data-t="makeText">Apps are native ARM code in the .cvr format, written in Rust with the kit in the LOSOS' repository. A simulator runs them on your computer before they meet a phone. An app has to ask before it uses the camera, the microphone, Bluetooth or the internet.</p>
+    <ul class="links">
+      <li><a href="https://github.com/kahurangitama/losos/blob/main/docs/dist/SYSTEM_API.ai.md" data-t="l1">What the system offers to apps</a></li>
+      <li><a href="https://github.com/kahurangitama/losos/blob/main/docs/dist/CAVIAR.ai.md" data-t="l2">The .cvr format</a></li>
+      <li><a href="https://github.com/kahurangitama/losos/tree/main/apps" data-t="l3">Source of these apps</a></li>
+      <li><a href="https://github.com/kahurangitama/losos/issues" data-t="l4">Report a problem</a></li>
+    </ul>
+  </div>
+</section>
+</main>
+
+<footer class="band">
+  <p data-t="foot">T9 words: FrequencyWords (CC BY-SA 4.0) and the dictionaries of LibreOffice (Ukrainian: MPL 1.1). Lettering: Exo 2 (OFL).</p>
+  <p>© 2026 LOSOS' contributors</p>
+</footer>
+
+<dialog id="box" aria-labelledby="boxName">
+  <form method="dialog"><button class="x" aria-label="Close">×</button></form>
+  <div class="boxhead"><img class="icon" id="boxIcon" alt="" width="72" height="72"><div><h2 id="boxName" tabindex="-1" autofocus></h2><p id="boxSub"></p></div></div>
+  <div class="shots" id="shots"></div>
+  <p id="boxAbout"></p>
+  <dl id="facts"></dl>
+  <p class="go"><a class="btn" id="get" download></a></p>
+</dialog>
+<script type="module" src="web/page.js"></script>
+</body>
+</html>
