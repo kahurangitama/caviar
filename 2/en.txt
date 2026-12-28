@@ -6,7 +6,7 @@ com.sc6531e.calculator	1.0.1	0.9.3	14897	0	0	3	en	240x320	1	LOSOS	Calculator	Cal
 com.sc6531e.calendar	1.0.1	0.9.3	13032	0	0	3	en	240x320	1	LOSOS	Calendar	Month calendar.
 com.sc6531e.camera	1.0.1	0.9.3	38116	b	0	2	en	240x320	0	LOSOS	Camera	Takes photos and films.
 com.sc6531e.clock	1.0.1	0.9.3	14638	0	0	3	en	240x320	1	LOSOS	Clock	Stopwatch, timer and world clock.
-com.sc6531e.ember	1.0.0	0.9.3	135523	1	0	1	en,uk	240x320	3	LOSOS	Emberdeep	A 3D dungeon crawler: endless dungeons, warrior or mage, monsters, loot and one ember between you and the dark.
+com.sc6531e.ember	1.1.0	0.9.3	436494	1	0	1	en,uk	240x320	3	LOSOS	Emberdeep	A 3D dungeon crawler: endless dungeons, warrior or mage, monsters, loot and one ember between you and the dark.
 com.sc6531e.input-en	1.0.0	0.9.3	777906	0	2	0	en		0	LOSOS	English T9	A dictionary for English text entry. Words: FrequencyWords (CC BY-SA 4.0), LibreOffice.
 com.sc6531e.files	2.0.0	0.9.4	31275	4	0	4	en,uk	240x320	2	LOSOS	Files	Files on the card: move, copy, rename, send, delete, install.
 com.sc6531e.gallery	1.0.1	0.9.3	45664	0	0	2	en	240x320	3	LOSOS	Gallery	Shows the pictures on the card.
